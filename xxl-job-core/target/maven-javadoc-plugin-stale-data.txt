@@ -1,0 +1,91 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-classpath
+'D:/repository/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar;D:/repository/jakarta/annotation/jakarta.annotation-api/3.0.0/jakarta.annotation-api-3.0.0.jar;D:/repository/io/netty/netty-codec-http/4.2.7.Final/netty-codec-http-4.2.7.Final.jar;D:/repository/io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.jar;D:/repository/io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.jar;D:/repository/io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.jar;D:/repository/io/netty/netty-resolver/4.2.7.Final/netty-resolver-4.2.7.Final.jar;D:/repository/io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.jar;D:/repository/io/netty/netty-codec-compression/4.2.7.Final/netty-codec-compression-4.2.7.Final.jar;D:/repository/io/netty/netty-handler/4.2.7.Final/netty-handler-4.2.7.Final.jar;D:/repository/io/netty/netty-transport-native-unix-common/4.2.7.Final/netty-transport-native-unix-common-4.2.7.Final.jar;D:/repository/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar;D:/repository/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar;D:/repository/com/xuxueli/xxl-tool/2.3.2/xxl-tool-2.3.2.jar;D:/repository/org/apache/groovy/groovy/5.0.3/groovy-5.0.3.jar;D:/repository/org/springframework/spring-context/7.0.1/spring-context-7.0.1.jar;D:/repository/org/springframework/spring-aop/7.0.1/spring-aop-7.0.1.jar;D:/repository/org/springframework/spring-beans/7.0.1/spring-beans-7.0.1.jar;D:/repository/org/springframework/spring-core/7.0.1/spring-core-7.0.1.jar;D:/repository/commons-logging/commons-logging/1.3.5/commons-logging-1.3.5.jar;D:/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar;D:/repository/org/springframework/spring-expression/7.0.1/spring-expression-7.0.1.jar;D:/repository/io/micrometer/micrometer-observation/1.16.0/micrometer-observation-1.16.0.jar;D:/repository/io/micrometer/micrometer-commons/1.16.0/micrometer-commons-1.16.0.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'17'
+-sourcepath
+'D:/项目/cipa/workspace/cipa-data-clean/xxl-job/xxl-job-core/src/main/java;D:/项目/cipa/workspace/cipa-data-clean/xxl-job/xxl-job-core/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'D:/项目/cipa/workspace/cipa-data-clean/xxl-job/xxl-job-core/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-Xdoclint:none
+-doctitle
+'xxl-job-core 3.3.1 API'
+-use
+-version
+-windowtitle
+'xxl-job-core 3.3.1 API'
+com.xxl.job.core.constant
+com.xxl.job.core.context
+com.xxl.job.core.executor.impl
+com.xxl.job.core.executor
+com.xxl.job.core.glue
+com.xxl.job.core.glue.impl
+com.xxl.job.core.handler.annotation
+com.xxl.job.core.handler
+com.xxl.job.core.handler.impl
+com.xxl.job.core.log
+com.xxl.job.core.openapi
+com.xxl.job.core.openapi.impl
+com.xxl.job.core.openapi.model
+com.xxl.job.core.server
+com.xxl.job.core.thread
+com.xxl.job.core.util.deprecated
+com.xxl.job.core.util
+D:\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar = 1773303745171
+D:\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar = 1773321538471
+D:\repository\io\netty\netty-codec-http\4.2.7.Final\netty-codec-http-4.2.7.Final.jar = 1778742169239
+D:\repository\io\netty\netty-common\4.2.7.Final\netty-common-4.2.7.Final.jar = 1778742169058
+D:\repository\io\netty\netty-buffer\4.2.7.Final\netty-buffer-4.2.7.Final.jar = 1778742169099
+D:\repository\io\netty\netty-transport\4.2.7.Final\netty-transport-4.2.7.Final.jar = 1778742169085
+D:\repository\io\netty\netty-resolver\4.2.7.Final\netty-resolver-4.2.7.Final.jar = 1778742169409
+D:\repository\io\netty\netty-codec-base\4.2.7.Final\netty-codec-base-4.2.7.Final.jar = 1778742169019
+D:\repository\io\netty\netty-codec-compression\4.2.7.Final\netty-codec-compression-4.2.7.Final.jar = 1778742168998
+D:\repository\io\netty\netty-handler\4.2.7.Final\netty-handler-4.2.7.Final.jar = 1778742169197
+D:\repository\io\netty\netty-transport-native-unix-common\4.2.7.Final\netty-transport-native-unix-common-4.2.7.Final.jar = 1778742169296
+D:\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar = 1775528413893
+D:\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar = 1773321539935
+D:\repository\com\xuxueli\xxl-tool\2.3.2\xxl-tool-2.3.2.jar = 1778742170113
+D:\repository\org\apache\groovy\groovy\5.0.3\groovy-5.0.3.jar = 1778742170300
+D:\repository\org\springframework\spring-context\7.0.1\spring-context-7.0.1.jar = 1778742169670
+D:\repository\org\springframework\spring-aop\7.0.1\spring-aop-7.0.1.jar = 1778742169670
+D:\repository\org\springframework\spring-beans\7.0.1\spring-beans-7.0.1.jar = 1778742169789
+D:\repository\org\springframework\spring-core\7.0.1\spring-core-7.0.1.jar = 1778742169643
+D:\repository\commons-logging\commons-logging\1.3.5\commons-logging-1.3.5.jar = 1773321538298
+D:\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar = 1773303746062
+D:\repository\org\springframework\spring-expression\7.0.1\spring-expression-7.0.1.jar = 1778742169462
+D:\repository\io\micrometer\micrometer-observation\1.16.0\micrometer-observation-1.16.0.jar = 1778742169685
+D:\repository\io\micrometer\micrometer-commons\1.16.0\micrometer-commons-1.16.0.jar = 1778742169608
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\src\main\java = 1779931889484
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\generated-sources\annotations = 1780968775508
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\allclasses-index.html = 1780968779114
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\allpackages-index.html = 1780968779116
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\constant-values.html = 1780968778905
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\element-list = 1780968778776
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\help-doc.html = 1780968779146
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\index-all.html = 1780968779141
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\index.html = 1780968779097
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\jquery-ui.overrides.css = 1780968779183
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\member-search-index.js = 1780968779120
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\module-search-index.js = 1780968779117
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\overview-summary.html = 1780968779142
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\overview-tree.html = 1780968779094
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\package-search-index.js = 1780968779118
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\script.js = 1780968779148
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\search.js = 1780968779151
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\serialized-form.html = 1780968778918
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\stylesheet.css = 1780968779147
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\tag-search-index.js = 1780968779121
+D:\项目\cipa\workspace\cipa-data-clean\xxl-job\xxl-job-core\target\reports\apidocs\type-search-index.js = 1780968779119

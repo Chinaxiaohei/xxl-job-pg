@@ -1,0 +1,1 @@
+import{_ as s,y as n,z as r,E as t}from"./index-Td-5WBEL.js";const c={};function o(a,e){return r(),n("div",null,e[0]||(e[0]=[t("div",{class:"w-[100%] h-[500px] bg-[#f6f8fc]"},"223",-1)]))}const d=s(c,[["render",o]]);export{d as default};
